@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agenda de Contatos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Minha Agenda</h1>
+
+    <div class="card">
+      <!-- Formulário de cadastro -->
+      <section class="form-section">
+        <form id="formContato">
+          <input 
+            type="text" 
+            id="nome" 
+            placeholder="Nome completo" 
+            required
+          >
+          <input 
+            type="email" 
+            id="email" 
+            placeholder="E-mail" 
+            required
+          >
+          <input 
+            type="tel" 
+            id="telefone" 
+            placeholder="Telefone (com DDD)" 
+            required
+          >
+          <button type="submit">+ Adicionar Contato</button>
+        </form>
+      </section>
+
+      <!-- Filtro -->
+      <section class="filter-section">
+        <input 
+          type="text" 
+          id="filtro" 
+          placeholder="Buscar por nome, email ou telefone..."
+        >
+      </section>
+
+      <!-- Contador -->
+      <div class="contador" id="totalContatos">
+        Total de contatos: 0
+      </div>
+
+      <!-- Tabela de contatos -->
+      <table id="tabelaContatos">
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>E-mail</th>
+            <th>Telefone</th>
+          </tr>
+        </thead>
+        <tbody id="listaContatos"></tbody>
+      </table>
+
+      <div id="mensagemVazia" class="mensagem-vazia">
+        Ainda não há contatos cadastrados...
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
